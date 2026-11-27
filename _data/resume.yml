@@ -1,84 +1,76 @@
-# 数据格式可以为 yaml(文件以.yml结尾) 或者json(文件以.json结尾)
-# 如果YAML格式的数据请先检查格式是否有误，可选检查工具 http://www.yamllint.com
-
-title: "个人简历"
-lang: "zh" #语言设置 zh表示中文 en 表示英语
+title: "章震南"
+lang: "zh"
 name: "章震南"
-jobtitle: "" #可空不显示
-photo: "" #照片可空，不显示
+jobtitle: "前端开发实习生（安全平台方向）"
+photo: ""
 
-#联系方式
-contact: #联系方式连接等3~5行
-- text: "202430551939@mail.scut.edu.com" #文本内容
-  href: 'mailto:202430551939@mail.scut.edu.com' #链接，无链接则空  
-  icon: 'icons/email.svg' #图标 svg文件
-- text: "18319698849"
-  href: 'tel:18319698849'
-  icon: 'icons/phone.svg'
-- text: "Chenan_LightFox"
-  href: 'https://github.com/Chenan-LightFox'
-  icon: "icons/github.svg"
-  attr: 'target="_blank"' #新标签页打开
-  # - text: "地址"
-  #   icon: "icons/location.svg"
+contact:
+  - text: "202430551939@mail.scut.edu.com"
+    href: "mailto:202430551939@mail.scut.edu.com"
+    icon: "icons/email.svg"
+  - text: "18319698849"
+    href: "tel:18319698849"
+    icon: "icons/phone.svg"
+  - text: "Chenan-LightFox"
+    href: "https://github.com/Chenan-LightFox"
+    icon: "icons/github.svg"
+    attr: 'target="_blank" rel="noopener noreferrer"'
 
-#main下面是主体内容，类别条数不限
-main: #简历主要内容，
-- type: education
-  name: 教育经历
-  content: #内容基本格式 标题-副标题-日期-详细内容 (都允许空)
-  - title: 华南理工大学
-    duration: 在读（预计2028年毕业）
-    sub: 本科
-    detail: 软件工程 2班
+main:
+  - type: education
+    name: "教育经历"
+    content:
+      - title: "华南理工大学"
+        sub: "软件工程｜本科"
+        duration: "在读，预计 2028 年毕业"
 
-- type: skills
-  name: 专业能力
-  content:
-  - title: 拥有自建的网站，也有web app前后端开发经验；
-  - title: 熟练掌握JavaScript/TypeScript / C++ / Java编程，熟悉Python及Rust；
-  - title: 对AI Agent有较为深入的了解，能够熟练运用AI工具；
-  - title: 曾参与多个项目，有丰富的Git使用经验和较强的版本管理意识；
-  - title: 在APMCM、MCM等数学建模竞中担任论文手，能熟练使用LaTeX进行论文写作，具有良好的英语读写功底。
+  - type: skills
+    name: "专业能力"
+    content:
+      - title: "前端开发"
+        detail: "使用 HTML/CSS、JavaScript 开发页面与交互；具有 React、Vite 项目实践，参与组件复用、异步请求处理与页面状态同步；具备 TypeScript 编程基础。"
+      - title: "服务端与安全业务"
+        detail: "具有 Node.js/Express 接口开发经验，项目实践涉及管理员角色权限、用户封禁/解封、服务端目标权限校验与操作留痕。"
+      - title: "工程协作与验证"
+        detail: "使用 Git 与 GitHub 进行版本管理、提交和 PR 协作；为管理后台补充接口权限矩阵与 Playwright 浏览器交互测试。"
+      - title: "计算机基础"
+        detail: "具备 C++、Java 编程基础，有基于 Winsock 的网络通信项目实践；能够阅读英文技术资料并使用 LaTeX 写作。"
 
-- type: projects
-  name: 项目经验
-  content:
-  - title: 在线美食标记地图
-    duration: dinnerparty_foodmap | 2026/02/19 - 至今
-    sub: 项目架构与管理、部分代码编写
-    detail: 基于Node.js和Amap API开发的网页端及移动端美食地图，自主开发用户管理系统、地点管理、渲染引擎、喜好算法、推荐算法、社区功能等，搭建了多用户管理维护的在线美食交流平台。
-  - title: 多用户在线聊天系统
-    duration: CMD_online_chatroom | 2025/06/15 - 2025/06/18
-    sub: 项目架构、代码编写
-    detail: 基于Windows命令行的在线聊天室系统，运用Winsock API，独立开发用户匹配引擎，根据分词的各项特征的余弦相似度，实现了C++框架下的基于共同话题及兴趣的多用户高并发聊天功能，还支持多房间管理、消息广播、页面双缓冲渲染、聊天记录持久化等功能。
-  - title: 基于 Minecraft 环境的多智能体协作与进化架构研究
-    duration: steveX | 2026/03 - 至今
-    sub: Agent api开发与维护
-    detail: 本项目的核心目标是探索并构建一套全新的、以“版本控制”与“群体进化”为核心的多智能体系统架构，旨在突破当前 AI Agent 技术的局限性。
-  - title: DragonOS开源社区
-    duration: DragonOS | 2025/01 - 2025/02
-    sub: 初步学习
-    detail: 在DragonOS冬令营中参与了线上科研，通过labs任务初步掌握了多平台编程和Rust语法，具备了开源思维。
+  - type: projects
+    name: "项目与开源实践"
+    content:
+      - title: "饭联地图｜在线美食地图与社区"
+        url: "https://github.com/DinnerpartyFoodMap/dinnerparty_community"
+        sub: "协作开发｜网页框架、业务模块与登录鉴权"
+        duration: "2026.02—至今"
+        detail: |
+          <p><strong>项目技术栈：</strong>React 18 / JavaScript / Vite / Node.js / Express。面向多用户的美食地图与交流社区，负责网页框架及多个业务模块，参与推荐与喜好算法开发。</p>
+          <ul>
+            <li><strong>业务与组件：</strong>负责地点详情、聚餐及展会活动模块；复用响应式面板、表单和地图选点组件，实现详情与图片展示、展会活动新增/编辑/下架，处理表单校验、请求取消与提交状态。</li>
+            <li><strong>后台权限：</strong>迭代三类管理员权限与封禁/解封交互，联动页面入口与后端授权；在事务内检查目标最新角色，拒绝越权操作管理员，请求期间禁用刷新和重复操作，避免状态回写冲突。</li>
+            <li><strong>登录鉴权：</strong>参与登录恢复与会话校验链路，区分凭证失效与临时网络异常，支持跨标签页同步及联网/回前台重试，避免短暂失败触发误登出。</li>
+            <li><strong>自动化测试：</strong>新增接口权限矩阵与 Playwright 用例，覆盖游客、普通用户、管理员的访问边界，以及取消、拒绝后重试、延迟响应和桌面/窄屏操作后的数据库状态。</li>
+          </ul>
 
-- type: competence
-  name: 综合素质
-  content:
-  - title: 团队协作
-    detail: 曾参加过DragonOS冬令营，具备有良好的沟通能力与团队服务意识，乐于在开源社区和技术团队中贡献力量。
-  - title: 高执行力和架构能力
-    detail: 能够快速将项目构想落地，并给出较为具体的MVP（最小可执行）方案、项目细节方案等，具备良好的全局视野。
+      - title: "steveX｜Minecraft Agent 开源项目"
+        url: "https://github.com/Chenan-LightFox/steveX"
+        sub: "开源贡献｜控制台状态同步与命令调用修复"
+        duration: "2026.03—至今"
+        detail: |
+          <p><strong>项目技术栈：</strong>JavaScript / Node.js / Express / WebSocket。基于 piggy4/steveX 参与开源贡献。</p>
+          <ul>
+            <li><strong>状态同步：</strong>针对配置重载后 Agent 被误标离线的问题，补充连接阶段标记与生命周期事件处理，增加 WebSocket 周期快照及前端刷新；修复获上游采纳。</li>
+            <li><strong>调用链排障：</strong>修复命令分发时遗漏 Agent 上下文参数的问题，补齐 handler 第三参传递；相关 PR 已合并。</li>
+          </ul>
 
-#footer 脚注，打印版和web版不同不显示
-footer: #脚注多组
-  print: #打印版markdown或者html
+      - title: "多用户在线聊天系统"
+        sub: "项目实践｜C++ 网络编程"
+        duration: "2025.06"
+        detail: "基于 Winsock 实现多房间通信、消息广播与聊天记录持久化；使用文本特征余弦相似度进行用户兴趣匹配，并通过双缓冲改善命令行界面显示。"
+
+footer:
+  print:
   screen:
-  - text: "简历脚注"
-  #   href: '/'
-  - text: "Made with &hearts; by NewFuture"
-    href: "https://github.com/NewFuture/CV/"
-
-#页面额外js脚本，如xx统计
+    - text: "GitHub"
+      href: "https://github.com/Chenan-LightFox"
 scripts:
-#- src: "assets/js/resume.js"
-#  defer: defer #可以设置defer或者sync异步加载
