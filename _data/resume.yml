@@ -36,7 +36,7 @@ main: #简历主要内容，
   name: 专业能力
   content:
   - title: 拥有自建的网站，也有web app前后端开发经验；
-  - title: 熟练掌握C++ / Java编程，熟悉Python及Rust；
+  - title: 熟练掌握JavaScript/TypeScript / C++ / Java编程，熟悉Python及Rust；
   - title: 对AI Agent有较为深入的了解，能够熟练运用AI工具；
   - title: 曾参与多个项目，有丰富的Git使用经验和较强的版本管理意识；
   - title: 在APMCM、MCM等数学建模竞中担任论文手，能熟练使用LaTeX进行论文写作，具有良好的英语读写功底。
@@ -44,14 +44,14 @@ main: #简历主要内容，
 - type: projects
   name: 项目经验
   content:
+  - title: 在线美食标记地图
+    duration: dinnerparty_foodmap | 2026/02/19 - 至今
+    sub: 项目架构与管理、部分代码编写
+    detail: 基于Node.js和Amap API开发的网页端及移动端美食地图，自主开发用户管理系统、地点管理、渲染引擎、喜好算法、推荐算法、社区功能等，搭建了多用户管理维护的在线美食交流平台。
   - title: 多用户在线聊天系统
     duration: CMD_online_chatroom | 2025/06/15 - 2025/06/18
     sub: 项目架构、代码编写
     detail: 基于Windows命令行的在线聊天室系统，运用Winsock API，独立开发用户匹配引擎，根据分词的各项特征的余弦相似度，实现了C++框架下的基于共同话题及兴趣的多用户高并发聊天功能，还支持多房间管理、消息广播、页面双缓冲渲染、聊天记录持久化等功能。
-  - title: Web在线美食标记地图
-    duration: YUYUKO_food_map | 2026/02/19 - 至今
-    sub: 项目架构与管理、部分代码编写
-    detail: 基于Node.js和Amap API开发的网页端美食地图，自主开发用户管理系统、地点管理与渲染引擎等，搭建了多用户管理维护的web在线美食交流平台。
   - title: 基于 Minecraft 环境的多智能体协作与进化架构研究
     duration: steveX | 2026/03 - 至今
     sub: Agent api开发与维护
